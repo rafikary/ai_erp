@@ -1,0 +1,22 @@
+{
+  "name": "enterprise-ops-platform",
+  "version": "1.0.0",
+  "description": "Enterprise OPS Platform – Modular ERP for multi-client operations",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "pnpm --filter web dev",
+    "build:web": "pnpm --filter web build",
+    "lint": "pnpm --filter web lint"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  }
+}
